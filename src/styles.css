@@ -1,0 +1,10 @@
+/* Минимальные стили — центрированная форма и карточка */
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:#f3f4f6;}
+.page {min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px;}
+.card {background:#fff; padding:20px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.08); width:100%; max-width:380px;}
+.input{width:100%; padding:10px; border:1px solid #d1d5db; border-radius:8px; margin-top:6px;}
+.btn{display:inline-block; width:100%; padding:10px; border-radius:8px; background:#2563eb; color:#fff; border:none; cursor:pointer; margin-top:10px;}
+.link{color:#2563eb; text-decoration:none;}
+.error{color:#dc2626; font-size:13px; margin-top:6px;}
+.text-center{text-align:center;}
